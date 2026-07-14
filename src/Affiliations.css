@@ -1,0 +1,35 @@
+#para100 {
+  width: 100%;
+  overflow: hidden;
+}
+#para50 {
+  font-size: 50px;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+#slider {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  width: max-content;
+  animation: animate 20s linear infinite;
+}
+@keyframes animate {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+#para51 {
+  height: 55px;
+}
+#para52 {
+  height: 50px;
+  width: 100px;
+}
+#para53 {
+  height: 100px;
+}
